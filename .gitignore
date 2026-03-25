@@ -1,0 +1,21 @@
+# Compilación de Maven
+/target/
+
+# Archivos de IDE
+*.iml
+.idea/
+.vscode/
+
+# Archivos de logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+.DS_Store
+
+# Dependencias descargadas
+/.mvn/wrapper/maven-wrapper.jar
+
+# Archivos de sistema
+Thumbs.db
